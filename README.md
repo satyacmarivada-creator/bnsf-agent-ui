@@ -8,6 +8,8 @@ Copied from the Parks & Recreation chat UI, with the same contract with the agen
 
 ## Demo videos
 
+**▶ [Watch them in your browser](https://satyacmarivada-creator.github.io/bnsf-agent-ui/)** (GitHub Pages, from `docs/index.html`).
+
 Recorded against the local model (qwen2.5:3b); its waits are fast-forwarded and marked on screen.
 Each has a transcript (`.md`) and a still (`.jpg`) beside it.
 
